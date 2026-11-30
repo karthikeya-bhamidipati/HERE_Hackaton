@@ -1,0 +1,14 @@
+﻿# Environment variables and secrets
+.env
+*.env
+!*.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
